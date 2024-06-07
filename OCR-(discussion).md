@@ -17,7 +17,7 @@ on noise generated in the video feed. We've attempted an average technique
 without improvement. We currently have no high-confidence path forward to
 improvement.
 
-`[??]` If training the OCR is already necessary, I wonder if the end result
+If training the OCR is already necessary, I wonder if the end result
 will also solve the noise issue. Phone cam OCRs translate images under much
 less stable conditions than our use cases. Granted, I've no idea what kind of
 image processing happens in those pipelines.
@@ -31,6 +31,21 @@ I am not confident that training the OCR will resolve the unstable recognition i
 
 I believe that we could iterate on this approach in parallel to training efforts.
 
+### CR:
+
+> appears to trigger the change event for the OCR
+
+But there is no change event as such. In a loop, mort records a video frame at 
+an interval (what mort calls its speed) and OCRs it. The number of OCR events
+is the same whether no pixels in the image changed or all of them did. The UI
+updates when a result comes back that's different from the previous one.
+
+In my testing with the short loop you sent me, I probably saw at least 10
+different OCR results if I let it run for awhile, so we're not even close to
+stable right now. I'm not against doing more with image preprocessing, just
+adding this info for the technical record. The target is jumping all over the
+place at the moment.
+
 ## Testing procedure
 
 ### CR:
@@ -40,7 +55,7 @@ enough to be accurate for any particular game. As I remember it so far, we've
 only talked about doing this with live gameplay footage; playing through enough
 of the game to get enough data.
 
-`[??]` Did we discuss other ideas I don't remember?
+Did we discuss other ideas I don't remember?
 
 I had another idea and want to discuss feasibility.
 
@@ -60,7 +75,7 @@ capturing a long enough video sample for all the screens.
 This seems like it would potentially be faster/more accurate than i.e. playing
 through the entire game to capture all dialog used.
 
-`[??]` Do we know if the assumptions above actually hold true, though?
+Do we know if the assumptions above actually hold true, though?
 
 **SB:**
 Playing through the game definitely could be a form of acquiring dialog in-situ and I'm open to this process. Originally I was going to manually grab examples that failed basic tests, and also feed the trainer lines of the entire font spritesheet for the game. No matter what, some degree of manual character labeling is going to be necessary for the training process. My plan is to start with one game, and see how much of a difference it makes as we expand outward to games that both of us and our community want to try to play. If we "get big enough", it would be nice to have a pipeline where members of the public can contribute training data to help out.

@@ -1,4 +1,32 @@
-## 2024-06-06
+## Accuracy
+
+### CR:
+
+The general problems with our current OCR tech as I understand them. We face
+both problems.
+
+1. Inaccurate recognition. 
+
+Source characters are mapped to incorrect characters in the OCR process.
+Training the OCR is the known path forward to improvement.
+
+2. Unstable recognition.
+
+The same image is converted to different OCR strings, with the result depending
+on noise generated in the video feed. We've attempted an average technique
+without improvement. We currently have no high-confidence path forward to
+improvement.
+
+`[??]` If training the OCR is already necessary, I wonder if the end result
+will also solve the noise issue. Phone cam OCRs translate images under much
+less stable conditions than our use cases. Granted, I've no idea what kind of
+image processing happens in those pipelines.
+
+Do we work prioritize training for accurate recognition first, and revisit
+stabilizing the source after getting results. Or is there value in working on
+stabilizing the image along with training?
+
+## Testing procedure
 
 ### CR:
 

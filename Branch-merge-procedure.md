@@ -34,6 +34,12 @@ All sessions must show a `success` result.
 
 #### mortess
 
+##### WSL
+
+`mortess "/mnt/c/Users/ChillRuns/share/mortar/python-project/test/data/mort/capture_00.png" || echo FAIL`
+
+##### SSH
+
 `mortess test/data/mort/capture_00.png || echo FAIL`
 
 The program must run without error and the text `FAIL` must not be shown after its output.

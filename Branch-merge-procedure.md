@@ -10,7 +10,11 @@ The tests must pass successfully.
 
 `$ pytest test/test_jp.py`
 
-These tests are distinct from the tests above. They must pass both when run from a local WSL installation, as well as when run over SSH from a remote machine.
+These tests are distinct from the tests above. The results must be identical both when run from a local WSL installation, as well as when run over SSH from a remote machine.
+
+This is the expected output as of [181ede9](https://github.com/spectrumbranch/mortar/commit/181ede92f05d03ea50c54b6569409a5394294470):
+
+`========== 106 failed, 9 passed, 131 skipped in 106.65s (0:01:46) ==========`
 
 ### nox
 

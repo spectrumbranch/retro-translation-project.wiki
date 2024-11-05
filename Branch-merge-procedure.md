@@ -55,6 +55,10 @@ $ mortar-cli mortar/examples/pipeline/basic.py
 
 In each case, the script must complete without error and must open an image viewer with the resulting image.
 
+### Documentation
+
+A public identifier is one that is not prefixed with `_`. Docstrings must be in place for all public identifiers outside of function/local scope.
+
 ### git merge
 
 #### Squash related commits

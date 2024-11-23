@@ -36,7 +36,7 @@ All sessions must show a `success` result.
 
 ##### WSL
 
-`mortess "/mnt/c/Users/ChillRuns/share/mortar/python-project/test/data/mort/capture_00.png" || echo FAIL`
+`mortess "/mnt/c/Users/ChillRuns/share/mortar/test/data/mort/capture_00.png" || echo FAIL`
 
 ##### SSH
 

@@ -44,13 +44,13 @@ All sessions must show a `success` result.
 
 The program must run without error and the text `FAIL` must not be shown after its output.
 
-#### mortar-cli
+#### mortar
 
 Make sure the application is working by running at least one image example and at least one pipeline example.
 
 ```
-$ mortar-cli mortar/examples/image/gray.py
-$ mortar-cli mortar/examples/pipeline/basic.py
+$ mortar mortar/examples/image/gray.py
+$ mortar mortar/examples/pipeline/basic.py
 ```
 
 In each case, the script must complete without error and must open an image viewer with the resulting image.

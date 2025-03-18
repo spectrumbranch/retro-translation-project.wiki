@@ -22,9 +22,9 @@ To run them along with the other checks above: `$ nox -t all`
 
 These tests are distinct from the tests in the previous section. The results must be identical both when run from a local WSL installation, as well as when run over SSH from a remote machine.
 
-This is the expected output as of [181ede9](https://github.com/spectrumbranch/mortar/commit/181ede92f05d03ea50c54b6569409a5394294470):
+This is the expected output as of [91acff5](https://github.com/spectrumbranch/mortar/commit/91acff5a994590c1e6c368c87163946dc32ec14e):
 
-`========== 106 failed, 9 passed, 131 skipped in 106.65s (0:01:46) ==========`
+`========== 200 failed, 46 passed in 615.65s (0:10:15) ==========`
 
 All sessions must show a `success` result.
 

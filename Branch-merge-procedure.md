@@ -30,21 +30,21 @@ All sessions must show a `success` result.
 
 ### Manual user interface tests
 
-#### mortess
+#### mortar tesseract
 
 ##### WSL
 
-`$ mortess "/mnt/c/Users/ChillRuns/share/mortar/tests/data/mort/capture_00.png" || echo FAIL`
+`$ mortar tesseract "/mnt/c/Users/ChillRuns/share/mortar/tests/data/mort/capture_00.png" || echo FAIL`
 
 ##### SSH
 
-`$ mortess tests/data/mort/capture_00.png || echo FAIL`
+`$ mortar tesseract tests/data/mort/capture_00.png || echo FAIL`
 
 The program must run without error and the text `FAIL` must not be shown after its output.
 
-#### mortvids
+#### mortar video
 
-`$ mortvids || echo FAIL`
+`$ mortar video || echo FAIL`
 
 The program must run without error and the text `FAIL` must not be shown after its output.
  
@@ -53,8 +53,8 @@ The program must run without error and the text `FAIL` must not be shown after i
 Make sure the application is working by running at least one image example and at least one pipeline example.
 
 ```
-$ mortar src/mortar/examples/image/gray.py
-$ mortar src/mortar/examples/pipeline/basic.py
+$ mortar shell src/mortar/examples/image/gray.py
+$ mortar shell src/mortar/examples/pipeline/basic.py
 ```
 
 In each case, the script must complete without error and must open an image viewer with the resulting image.

@@ -34,11 +34,11 @@ All sessions must show a `success` result.
 
 ##### WSL
 
-`$ mortar tesseract "/mnt/c/Users/ChillRuns/share/mortar/tests/data/mort/capture_00.png" || echo FAIL`
+`$ mortar tesseract "/mnt/c/Users/ChillRuns/share/mortar/data/ocr/mort/capture_00.png" || echo FAIL`
 
 ##### SSH
 
-`$ mortar tesseract tests/data/mort/capture_00.png || echo FAIL`
+`$ mortar tesseract data/ocr/mort/capture_00.png || echo FAIL`
 
 The program must run without error and the text `FAIL` must not be shown after its output.
 

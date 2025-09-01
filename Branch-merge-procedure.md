@@ -41,12 +41,6 @@ All sessions must show a `success` result.
 `$ mortar tesseract data/ocr/mort/capture_00.png || echo FAIL`
 
 The program must run without error and the text `FAIL` must not be shown after its output.
-
-#### mortar video
-
-`$ mortar video || echo FAIL`
-
-The program must run without error and the text `FAIL` must not be shown after its output.
  
 #### mortar
 

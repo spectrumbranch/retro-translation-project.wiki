@@ -23,7 +23,7 @@ by OCR engine
 
 ## Train OCR
 
-Use generated ground truth as input for traning session; train OCR model.
+Use generated ground truth as input for training session; train OCR model.
 
 ## Evaluate results
 

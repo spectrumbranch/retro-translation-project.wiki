@@ -8,6 +8,8 @@
 
 Convert source video files to still images.
 
+- Potentially use [detector](https://github.com/spectrumbranch/mortar/blob/main/src/mortar/image/detector.py) to find rectangles in video, [classifier](https://github.com/spectrumbranch/mortar/blob/main/src/mortar/examples/image/iog_jp_classifier.py) to identify and generate only useful images (those with dialogue).
+
 ## Prepare images for OCR training
 
 Process images, generating "optimal" inputs for OCR engine.

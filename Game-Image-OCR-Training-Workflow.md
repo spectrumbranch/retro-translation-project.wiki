@@ -1,5 +1,3 @@
-# OCR Improvement Workflow
-
 1. Convert source video files to images
 2. Prepare images for OCR training
 3. Prepare ground truth (training/verification data) for OCR.
